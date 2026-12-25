@@ -1,16 +1,57 @@
+<div align="center">
+
 # Fix Board
 
-Fix Board was built to make working on your projects feel effortless. Draw on the screen, talk it through, and the AI you've connected on your PC handles the rest.
+### Circle it. Say it. Fix it. See it live.
 
-Works with Android apps, websites, and anything else your AI works on.
+**The visual side of Claude Code.** Look at your app on a tablet, circle what's wrong, say what you want, and your AI coding agent fixes it. One tap and you're looking at the new version.
 
-Version [1.0] · **Free during early access** ([license](LICENSE.md))
+<img src="demo.gif" alt="Circling a problem on the tablet, saying the fix, and seeing the app update" width="720">
+
+**Free during early access** · Android tablet + Windows PC · Works with Claude Code, Codex, Gemini CLI and other AI coding agents
+
+[**Download**](#get-set-up-in-3-steps) · [**Watch it in action**](https://www.youtube.com/@FixBoardApp) · [**Discord**](https://discord.gg/XvbHmUPppT)
+
+</div>
+
+---
+
+## Why Fix Board
+
+Building with an AI agent is fast until you have to *describe* what's wrong. "The button in the top corner is a bit too far left and the text overlaps when you scroll…" Typing that into a terminal is slow, and the AI still has to guess what you mean.
+
+With Fix Board you just **show it**:
+
+1. **Look.** Open your app or web page, on the tablet or on your phone. Your phone's screen shows live on the board.
+2. **Circle it.** Draw right on the screen: circle it, cross it out, point an arrow at it.
+3. **Say it.** Talk the way you'd talk to someone next to you. Your words are written out as you speak.
+4. **Fix it.** Tap Send. Your picture and words go to the AI agent on your PC, and it gets to work.
+5. **See it live.** When it's done, one tap puts the new version on your tablet or phone. Not right yet? Circle it again.
+
+You stay on the tablet, testing and talking, while your AI writes the code.
+
+## What it works on
+
+- **Phone apps:** your real phone's screen mirrors onto the board, and new builds go straight to the phone.
+- **Tablet apps:** test them right on the tablet, with Fix Board floating over them.
+- **Web pages:** open your site and circle what needs fixing.
+- **Anything else your AI works on:** if you can see it, you can circle it and say it.
+
+## What it's like
+
+- **A row for every fix.** Each one shows where it's at: Sent, Working, Ready, Check It.
+- **Talk to your AI** in the board's chat whenever you want.
+- **Mockups:** your AI can send you designs to look at, and you circle and comment on them like anything else.
+- **Several projects:** switch between apps and websites, each with its own AI.
+- **Record your screen** with your voice and camera, to share what you're building.
+
+I built a whole new app and its website from scratch with Fix Board in two days, and I build Fix Board with Fix Board itself every day.
 
 ---
 
 ## Fix Board has no AI of its own
 
-Fix Board doesn't include any AI. It's the go-between: it carries what you draw and say from your tablet to **your own AI coding agent** on your PC, whichever one you use (Claude Code, Codex, Gemini, Grok or another), and brings its answers back.
+Fix Board doesn't include any AI. It's the go-between: it carries what you draw and say from your tablet to **your own AI coding agent** on your PC, whichever one you use (Claude Code, Codex, Gemini CLI or another), and brings its answers back.
 
 That means:
 - **You** choose and set up your AI agent, and its provider's terms and privacy rules apply to it.
@@ -19,12 +60,18 @@ That means:
 
 ---
 
+## It's early: come try it
+
+Fix Board is brand new, and you'd be one of the first people to use it. It works well every day, but expect rough edges. If you try it, I'd love to hear how setup went, especially if you got stuck. Tell me on [Discord](https://discord.gg/XvbHmUPppT).
+
 ## Before you start
 
 - **Your tablet, phone and PC need to be on the same Wi-Fi.**
 - An **Android tablet** (Android 10 or newer).
 - A **Windows PC** (Mac not tested yet) with Python 3.9 or newer, and an AI coding agent you already use.
 - An **Android phone** (optional, Android 10 or newer), to show your phone's screen on the board.
+
+**Your voice uses your tablet's own speech-to-text.** Fix Board has no speech engine built in, which keeps it small (about 3 MB). How well it hears you depends on your tablet: newer tablets with Google's on-device speech work best. Some tablets without Google's apps (such as Amazon Fire) may have no speech-to-text, and then the Mic won't work on them.
 
 ## Get set up in 3 steps
 
@@ -36,7 +83,7 @@ That means:
 
 ### 2. On your phone: Fix Board Mirror (optional)
 
-Shows your phone's screen live on the board. Open your app on your phone, and circle and talk over it on the tablet. Tapping Restart puts your app's newest version on your phone too, while it's showing.
+Shows your phone's screen live on the board. Open your app on your phone, and circle and talk over it on the tablet. When your AI finishes a fix, your app's newest version goes onto your phone too, while it's showing.
 
 [**Download Fix Board Mirror for your phone**](https://github.com/Richie-Portal23/fixboard/releases/latest/download/fixboard-mirror.apk)
 
@@ -89,4 +136,4 @@ Watch real fixes on **YouTube**: https://www.youtube.com/@FixBoardApp
 
 Free during early access for individuals, students, non-profits and businesses under USD $500,000 in yearly revenue. Larger businesses can try it free for 60 days, then need a commercial license. Use at your own risk. See [LICENSE](LICENSE.md) for the full terms and [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md) for the open-source parts included.
 
-Fix Board is made by Portal 23 Inc. © 2026 Portal 23 Inc. · support@fixboard.ca
+Fix Board is made by Richie at Portal 23 Inc. © 2026 Portal 23 Inc. · support@fixboard.ca
